@@ -1,0 +1,24 @@
+[Unit]
+Description=DV0 Mirror QWERTY input engine (idle until launched)
+After=systemd-logind.service
+Wants=systemd-logind.service
+
+[Service]
+Type=simple
+ExecStartPre=/sbin/modprobe uinput
+ExecStart=/usr/bin/python3 /usr/lib/dv0-mirror-qwerty/daemon.py
+RuntimeDirectory=dv0-mirror-qwerty
+RuntimeDirectoryMode=0755
+Restart=on-failure
+RestartSec=2
+NoNewPrivileges=yes
+ProtectHome=yes
+ProtectSystem=strict
+PrivateTmp=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_UNIX
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

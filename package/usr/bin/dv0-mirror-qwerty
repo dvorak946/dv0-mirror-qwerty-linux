@@ -1,0 +1,2 @@
+#!/bin/sh
+exec /usr/bin/python3 /usr/lib/dv0-mirror-qwerty/tray.py "$@"

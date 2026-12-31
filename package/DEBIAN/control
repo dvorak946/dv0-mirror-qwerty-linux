@@ -1,0 +1,10 @@
+Package: dv0-mirror-qwerty
+Version: 0.1.3
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: dv0
+Depends: python3 (>= 3.10), python3-evdev, python3-gi, gir1.2-gtk-3.0, gir1.2-ayatanaappindicator3-0.1, systemd, kmod
+Description: Mirror QWERTY one-handed keyboard remapper
+ Native Linux input remapping with a Cinnamon tray indicator.
+ Experimental first release, with an emergency stop shortcut.

@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Mirror QWERTY
+Comment=One-handed mirrored keyboard input
+Exec=/usr/bin/dv0-mirror-qwerty
+Icon=dv0-mirror-qwerty-active
+Terminal=false
+Categories=Utility;Accessibility;
